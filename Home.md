@@ -1,3 +1,8 @@
+## Table of Contents
+1. [What is Car Database?](What is Car Database?)
+2. [Functions/Features] (Functions/Features)
+3. [How to Use] (How to Use)
+
 ## What is Car Database?
 Car Database is, as the name describes, a car database program. The general purpose of this program is to allow users to upload cars to a database, such that other users can view information on these stored cars. Note that this is just for viewing car information, as there is no pricing information or option to purchase vehicles. The purpose of this program is solely to store and index information on cars.
 
